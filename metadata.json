@@ -1,0 +1,6 @@
+{
+  "name": "Meridian ATC",
+  "description": "Air Traffic Control Tower simulation and runway dispatch system with persistent database storage.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
